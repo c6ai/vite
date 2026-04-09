@@ -85,9 +85,9 @@
   },
   "//": "READ CONTRIBUTING.md to understand what to put under deps vs. devDeps!",
   "dependencies": {
-    "esbuild": "^0.24.0",
+    "esbuild": "^0.25.0",
     "postcss": "^8.4.47",
-    "rollup": "^4.20.0"
+    "rollup": "^4.59.0"
   },
   "optionalDependencies": {
     "fsevents": "~2.3.3"
@@ -111,7 +111,7 @@
     "connect": "^3.7.0",
     "convert-source-map": "^2.0.0",
     "cors": "^2.8.5",
-    "cross-spawn": "^7.0.3",
+    "cross-spawn": "^7.0.5",
     "debug": "^4.3.7",
     "dep-types": "link:./src/types",
     "dotenv": "^16.4.5",
@@ -128,13 +128,13 @@
     "micromatch": "^4.0.8",
     "mlly": "^1.7.1",
     "mrmime": "^2.0.0",
-    "nanoid": "^5.0.7",
+    "nanoid": "^5.0.9",
     "open": "^8.4.2",
     "parse5": "^7.1.2",
     "pathe": "^1.1.2",
     "periscopic": "^4.0.2",
     "picocolors": "^1.1.0",
-    "picomatch": "^2.3.1",
+    "picomatch": "^2.3.2",
     "postcss-import": "^16.1.0",
     "postcss-load-config": "^4.0.2",
     "postcss-modules": "^6.0.0",
