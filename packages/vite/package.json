@@ -87,7 +87,7 @@
   "dependencies": {
     "esbuild": "^0.24.0",
     "postcss": "^8.4.47",
-    "rollup": "^4.20.0"
+    "rollup": "^4.59.0"
   },
   "optionalDependencies": {
     "fsevents": "~2.3.3"
@@ -134,7 +134,7 @@
     "pathe": "^1.1.2",
     "periscopic": "^4.0.2",
     "picocolors": "^1.1.0",
-    "picomatch": "^2.3.1",
+    "picomatch": "^2.3.2",
     "postcss-import": "^16.1.0",
     "postcss-load-config": "^4.0.2",
     "postcss-modules": "^6.0.0",
@@ -152,7 +152,7 @@
     "tslib": "^2.7.0",
     "types": "link:./types",
     "ufo": "^1.5.4",
-    "ws": "^8.18.0"
+    "ws": "^8.20.1"
   },
   "peerDependencies": {
     "@types/node": "^18.0.0 || >=20.0.0",
